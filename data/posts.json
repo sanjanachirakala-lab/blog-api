@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with Express.js",
+    "content": "Express is a minimal web framework for Node.js. In this post we create a server, add a route and send our first JSON response.",
+    "author": "Aarav Sharma",
+    "category": "Backend",
+    "createdAt": "2026-11-10T09:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Understanding REST API Design",
+    "content": "REST uses HTTP methods such as GET, POST, PUT and DELETE on resources like /posts. Good APIs also return meaningful status codes.",
+    "author": "Meera Iyer",
+    "category": "API",
+    "createdAt": "2026-11-12T14:15:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Middleware in Express Explained",
+    "content": "Middleware functions run between the request and the response. They can log, validate, authenticate or handle errors.",
+    "author": "Aarav Sharma",
+    "category": "Backend",
+    "createdAt": "2026-11-15T18:45:00.000Z"
+  }
+]
